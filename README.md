@@ -1,38 +1,38 @@
-<h2>Hi 😃, I'm Jonathan Monti!</h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+# Hi, I'm Jonathan Monti 👋
 
-[![Linkedin: jonathan-monti](https://img.shields.io/badge/-jonathanmonti-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jonathan-monti/)](https://www.linkedin.com/in/jonathan-monti/)
-![](https://visitor-badge.glitch.me/badge?page_id=jonamonti)
+**Full Stack Developer (Backend focus)** · Node.js · TypeScript · React · React Native
+MongoDB · PostgreSQL · AWS · 10+ years in data science before software
 
-### A little more about me...  
+I build APIs and web and mobile apps, and I like knowing why a system works, not only that it does. English (C2), Spanish (native), Portuguese (intermediate). Open to Full Stack and Backend Developer roles, remote or hybrid.
 
-```javascript
-var jona = {
-    pronouns: "He" | "Him",
-    code: ["Javascript"],
-    askMeAbout: ["web dev", "tech", "data science"],
-    technologies: {
-        frontEnd: {
-            js: ["React", "Redux"],
-            css: ["bootstrap"]
-        },
-        backEnd: {
-            js: ["node", "express"]
-        },
-        databases: ["mongo", "postgreSQL"],
-        misc: ["AWS S3 Buckets", "MercadoPago"]
-    },
-    currentProject: "Learning Typescript 🤓📱" 
-    otherInterests: ["reading", "sports", "travel"]
-};
-```
+## Featured project: Questions I got asked
 
-<b>I love connecting with different people</b> so if you want to say hi, let's connect! 🤝🏻 </em>
+Real questions from my technical interviews, with answers I wrote and checked. Built end to end, with every decision written down.
 
-<p align="center">
+**[Live site](https://questions-i-got-asked.dev/?utm_source=github&utm_medium=referral&utm_campaign=job-search-2026&utm_content=profile-readme)** · [Frontend repository](https://github.com/jonamonti/interview-questions-catalog-fe) · [Backend repository](https://github.com/jonamonti/interview-questions-catalog-be)
 
-<a href="https://www.linkedin.com/in/jonathan-monti/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Jonathan%20Monti-blue?style=flat-square&logo=linkedin"></a>
+| Area | What I used |
+| --- | --- |
+| Frontend | React, TypeScript, Vite, TanStack Query, filters and search kept in the URL |
+| Backend | Node.js, Express, TypeScript, Prisma, PostgreSQL (Neon), OpenAPI docs |
+| Infrastructure | Cloudflare (DNS, firewall, cache), Render, a Content Security Policy |
+| Quality | Jest and Supertest, GitHub Actions, Dependabot, a Playwright smoke test after every deploy |
+| Observability | UptimeRobot, Sentry, GA4 through Tag Manager, only after the visitor accepts |
 
-<a href="mailto:jonathanmonti@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-jonathanmonti@hotmail.com-blue?style=flat-square&logo=microsoftoutlook"></a>
+I used Claude Code as a pair programmer: one ticket per branch, and every pull request reviewed by me before it reached `main`.
 
-</p>
+## Tech
+
+- **Languages:** JavaScript, TypeScript, SQL
+- **Frontend:** React, React Native, Redux, Vite
+- **Backend:** Node.js, Express, REST APIs, JWT authentication, Socket.io
+- **Data:** PostgreSQL, MongoDB, Prisma, Sequelize
+- **Cloud and tools:** AWS (S3, Lambda, API Gateway, Cognito), Cloudflare, Render, Git, GitHub Actions, Jest
+
+Currently deepening: Redis, distributed systems and AWS serverless architecture.
+
+## Let's connect
+
+I like meeting people, so if you want to say hi, get in touch.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jonathan%20Monti-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jonathan-monti/)
